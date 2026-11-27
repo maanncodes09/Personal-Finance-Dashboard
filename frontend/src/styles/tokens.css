@@ -1,0 +1,23 @@
+:root {
+  --ink: #07050d;
+  --ink-raised: #0d0917;
+  --plum: #150f24;
+  --plum-high: #1d1533;
+  --violet: #8b5cf6;
+  --violet-deep: #6d3df0;
+  --lavender: #c4b5fd;
+  --text: #f6f3ff;
+  --text-dim: #a89fc4;
+  --text-faint: #8e84b0;
+  --border: rgba(167, 139, 250, 0.16);
+  --border-strong: rgba(167, 139, 250, 0.34);
+  --positive: #5eead4;
+  --warning: #fbbf24;
+  --danger: #fb7185;
+  --radius-card: 20px;
+  --radius-field: 14px;
+  --radius-pill: 999px;
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Figtree', 'Segoe UI', system-ui, sans-serif;
+  --sidebar-w: 256px;
+}
