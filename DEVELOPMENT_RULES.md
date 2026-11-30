@@ -26,3 +26,5 @@ Near-black background (#07050d), deep purple gradients, dark plum cards (#150f24
 - Login returns the same error for unknown email and wrong password.
 - Auth endpoints are rate-limited (50 per 15 min per IP).
 - OCR (Batch 8): client-side Tesseract.js is the planned approach, with mandatory user confirmation before saving.
+
+<!-- // -->

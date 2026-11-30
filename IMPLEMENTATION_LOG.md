@@ -191,3 +191,6 @@ Backend: **178 passed** (160 unit + 18 real-MongoDB integration; new tests cover
 
 ### Still NOT verified
 Browsers other than Firefox, real phones and touch behaviour, the web fonts as intended, print/PDF output, CSV in Excel, receipt OCR on real images, MongoDB versions other than 8.3.7. The scrollbar styling was added after the last screenshots were taken and has not been looked at.
+
+
+<!-- // -->
