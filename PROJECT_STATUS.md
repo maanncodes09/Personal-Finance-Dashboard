@@ -44,3 +44,5 @@ See README.md. Short version: `cd backend && cp .env.example .env && npm install
 
 ## Continuation prompt (paste into a new chat with the project ZIP attached)
 "I'm continuing a MERN Personal Finance Dashboard. The attached ZIP contains the complete project (all 10 batches are done). Read PROJECT_STATUS.md, README.md, DEVELOPMENT_RULES.md and TECHNICAL_DOCUMENTATION.md first. Then help me with: [describe the change, bug, or review finding]. Keep the rules in DEVELOPMENT_RULES.md (user-scoped queries, tests for boundaries, no claims of verification that was not run), update the progress documents, and re-zip when finished."
+
+<!-- // -->

@@ -61,3 +61,5 @@ Not found: 404. Validation: 400 with `errors[{field,message}]`. Unauthenticated:
 
 ## Environment and tests
 See README. Backend: `npm test` (160 unit tests; 18 integration tests with `MONGODB_TEST_URI`). Frontend: `npm test` (16 parser tests; e2e with `VITE_API_URL`), `npm run build`.
+
+<!-- // -->
