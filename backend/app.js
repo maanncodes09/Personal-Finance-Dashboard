@@ -59,11 +59,13 @@ app.get('/api/health', (_req, res) =>
 );
 
 // Core API routes
+// Core API routes
+// Core API routes
+app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/transactions', require('./routes/transactionRoutes'));
 app.use('/api/budgets', require('./routes/budgetRoutes'));
 app.use('/api/goals', require('./routes/goalRoutes'));
 
 app.use(notFound);
 app.use(errorHandler);
-
 module.exports = app;
