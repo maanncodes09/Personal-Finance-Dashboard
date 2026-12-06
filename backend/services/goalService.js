@@ -44,7 +44,7 @@ async function findOwned(userId, id) {
   return g;
 }
 
-const FIELDS = ['name', 'targetAmount', 'savedAmount', 'targetDate'];
+const FIELDS = ['name', 'targetAmount', 'targetDate'];
 const pick = (src) => FIELDS.reduce((o, k) => (src[k] !== undefined ? { ...o, [k]: src[k] } : o), {});
 
 const create = async (userId, body) => present(await Goal.create({ ...pick(body), user: userId }));
@@ -115,3 +115,4 @@ async function getTradeOff(userId, id, change) {
 }
 
 module.exports = { MILESTONES, goalProgress, averageMonthlyContribution, estimateCompletion, tradeOff, getTradeOff, addMonthsUTC, list, create, update, addContribution, remove, findOwned };
+

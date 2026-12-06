@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+﻿const mongoose = require('mongoose');
 const Recurring = require('../models/Recurring');
 const Transaction = require('../models/Transaction');
 const ApiError = require('../utils/ApiError');
@@ -87,7 +87,7 @@ async function generateDue(userId, now = new Date()) {
         });
         created += 1;
       } catch (e) {
-        await Recurring.updateOne({ _id: item._id, user: userId }, { nextDueDate: current }); // roll back the claim
+        await Recurring.updateOne({ _id: item._id, user: userId, nextDueDate: next }, { $set: { nextDueDate: current } }); // safe rollback
         throw e;
       }
       current = next;
@@ -97,3 +97,4 @@ async function generateDue(userId, now = new Date()) {
 }
 
 module.exports = { nextDueDate, monthlyEquivalent, endOfUtcDay, list, create, update, remove, generateDue, findOwned };
+
